@@ -1,4 +1,4 @@
-Create a auction system that respect the following rules:
+Create a auction system that respect the following rules using TDD:
 * Isn't possible to create a bid without an user bound
 * Isn't possible to create a bid without a value
 * Isn't possible to create a bid with negative value
